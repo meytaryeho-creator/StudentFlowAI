@@ -1,0 +1,5 @@
+{
+  "name": "StudentFlow AI",
+  "description": "Smart student planner that balances class schedules and assignments using AI to generate daily to-do lists.",
+  "requestFramePermissions": []
+}
